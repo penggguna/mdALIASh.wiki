@@ -1,4 +1,4 @@
- Berikut Perintah-Perintah mdaliash
+#  Perintah-Perintah mdaliash
 
  `susu = sudo su`
  `susu`
