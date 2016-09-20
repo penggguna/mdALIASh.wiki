@@ -1,5 +1,3 @@
-#  Perintah-Perintah mdaliash
-
  `susu = sudo su`
  `susu`
  
