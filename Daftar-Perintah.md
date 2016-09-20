@@ -1,3 +1,6 @@
+
+> Disarankan menggunakan tool pencarian (Ctrl+F) untk mengecek perintah mana yang tersedia/tidak tersedia. Jika belum tersedia atau perintahnya kurang cocok, bisa diubah di ~/bash_aliases. Atau lebih baiknya lagi berkontribusi mengembangkan mdaliash menjadi lebih baik
+
  `susu = sudo su`
  `susu`
  
