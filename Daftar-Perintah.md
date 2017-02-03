@@ -58,7 +58,7 @@
  `hapusdir(direktori) = rmdir`
  `hapusdir folderku`
  
- `lihat = cat`
+ `lihat = pygmentize`
  `lihat teks1.txt`
  
  `daftar = ls`
